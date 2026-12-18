@@ -257,6 +257,7 @@ footer{padding-block:0 40px;font:400 12px var(--mono);color:var(--muted)}
       <button class="btn" type="button" id="heroPlay">▶ Watch me explain</button>
       <a class="btn ghost" href="#work">See the work</a>
       <a class="btn ghost" href="https://github.com/Praneethchowdary07" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/korrapati-praneethchowdary" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
   <figure class="chart" aria-label="Illustrative chart of an SMA 20/50 crossover strategy, as used in the trading bot project">
@@ -270,7 +271,7 @@ footer{padding-block:0 40px;font:400 12px var(--mono);color:var(--muted)}
   <div style="--c:var(--leaf)"><b>4</b><span>projects built</span></div>
   <div style="--c:var(--code)"><b>2026</b><span>B.Tech graduate</span></div>
   <div style="--c:var(--trade)"><b>7</b><span>languages</span></div>
-  <div style="--c:var(--buddy)"><b>4</b><span>certifications</span></div>
+  <div style="--c:var(--buddy)"><b>3</b><span>certifications</span></div>
 </div>
 
 <section id="work">
@@ -280,13 +281,13 @@ footer{padding-block:0 40px;font:400 12px var(--mono);color:var(--muted)}
     <div>
       <div class="exp-id">EXP-01 <span class="tag">Computer vision</span></div>
       <h3>Plant Disease Detection</h3>
-      <p>Upload a leaf photo and get the likely disease, an estimate of how severe it is, and what to do next. A ResNet18 fine-tuned with transfer learning, served through a Flask web app.</p>
+      <p>Upload a leaf photo and get the likely disease, an estimate of how severe it is, and what to do next. A ResNet18 fine-tuned with transfer learning on 35,725 leaf images, reaching 98.5% validation accuracy, served through a Flask web app.</p>
       <dl class="spec">
-        <dt>Model</dt><dd>ResNet18, transfer learning (PyTorch)</dd>
+        <dt>Model</dt><dd>ResNet18, transfer learning (PyTorch) · 98.5% validation accuracy</dd>
         <dt>Pipeline</dt><dd>OpenCV preprocessing → classify → severity → advice</dd>
         <dt>Serving</dt><dd>Flask, exposed via Cloudflare Tunnel</dd>
       </dl>
-      <a class="gh" href="https://github.com/Praneethchowdary07" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
+      <a class="gh" href="https://github.com/Praneethchowdary07/Plant-Disease-Detection" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
     </div>
     <div class="demo" aria-label="Animation: a leaf being scanned, diseased spots boxed, severity meter filling">
       <div class="demo-cap"><span>leaf_scan.jpg</span><span>sample</span></div>
@@ -316,7 +317,8 @@ footer{padding-block:0 40px;font:400 12px var(--mono);color:var(--muted)}
         <dt>Backend</dt><dd>FastAPI (Python), deployed on Render</dd>
         <dt>Data</dt><dd>GitHub REST API</dd>
       </dl>
-      <a class="gh" href="https://github.com/Praneethchowdary07" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
+      <a class="gh" href="https://github.com/Praneethchowdary07/AI-Code-Reviewer" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
+      <a class="gh" href="https://ai-code-reviewer-ne5w.vercel.app/" target="_blank" rel="noopener">Try the live demo <span>→</span></a>
     </div>
     <div class="demo" aria-label="Animation: code being typed, then review comments appearing">
       <div class="demo-cap"><span>review · app.py</span><span>sample</span></div>
@@ -343,7 +345,7 @@ footer{padding-block:0 40px;font:400 12px var(--mono);color:var(--muted)}
         <dt>Strategy</dt><dd>SMA20 / SMA50 crossover, backtested</dd>
         <dt>Output</dt><dd>Matplotlib charts, CSV trade logs (Pandas)</dd>
       </dl>
-      <a class="gh" href="https://github.com/Praneethchowdary07" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
+      <a class="gh" href="https://github.com/Praneethchowdary07/Auto-Trading-Bot-for-Indian-Stock-Market" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
     </div>
     <div class="demo" aria-label="Animation: candlesticks appearing, moving average drawing, buy signal marked">
       <div class="demo-cap"><span>backtest · 1h</span><span>sample</span></div>
@@ -356,13 +358,13 @@ footer{padding-block:0 40px;font:400 12px var(--mono);color:var(--muted)}
 
   <article class="exp buddy">
     <div>
-      <div class="exp-id">EXP-04 <span class="tag">In progress</span></div>
+      <div class="exp-id">EXP-04 <span class="tag">AI agent</span></div>
       <h3>Buddy · personal AI assistant</h3>
-      <p>A Jarvis-style assistant I'm building in Python and FastAPI: hands-free voice chat, Telugu support, live news from the web, and several free-tier LLM providers chained together.</p>
+      <p>A Jarvis-style AI agent built during my Python internship: an LLM orchestrating 22 tools and services across 4 LLM providers with automatic failover, hands-free voice chat in English and Telugu, and live web news. Covered by 91 automated tests and a 28-case evaluation suite, shipped with Docker and CI/CD.</p>
       <dl class="spec">
-        <dt>Stack</dt><dd>Python, FastAPI, Groq + Gemini APIs</dd>
+        <dt>Stack</dt><dd>Python, FastAPI, LLM tool-calling, REST APIs</dd>
         <dt>Voice</dt><dd>Hands-free chat, English and Telugu</dd>
-        <dt>Status</dt><dd>Self-hosted, under active development</dd>
+        <dt>Engineering</dt><dd>Docker, GitHub Actions CI/CD, pytest · 91 tests</dd>
       </dl>
     </div>
     <div class="demo" aria-label="Animation: assistant orb spinning, voice waveform, chat in Telugu">
@@ -383,18 +385,18 @@ footer{padding-block:0 40px;font:400 12px var(--mono);color:var(--muted)}
     <div class="sk"><h4>Languages</h4><div class="chips"><span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>C / C++</span><span>SQL</span><span>R</span></div></div>
     <div class="sk"><h4>ML &amp; data</h4><div class="chips"><span>PyTorch</span><span>scikit-learn</span><span>Pandas</span><span>NumPy</span><span>OpenCV</span><span>Matplotlib</span><span>NLP</span><span>GenAI</span></div></div>
     <div class="sk"><h4>Web</h4><div class="chips"><span>React</span><span>Next.js</span><span>FastAPI</span><span>Flask</span><span>REST</span><span>HTML / CSS</span><span>Bootstrap</span></div></div>
-    <div class="sk"><h4>Ship it</h4><div class="chips"><span>Git &amp; GitHub</span><span>Vercel</span><span>Render</span><span>Cloudflare Tunnel</span><span>VS Code</span></div></div>
+    <div class="sk"><h4>Ship it</h4><div class="chips"><span>Git &amp; GitHub</span><span>Docker</span><span>CI/CD · GitHub Actions</span><span>pytest</span><span>Vercel</span><span>Render</span><span>Cloudflare Tunnel</span><span>VS Code</span></div></div>
   </div>
 </section>
 
 <section id="path">
   <div class="sec-head"><h2>Path so far</h2><p>Education, internship and certifications.</p></div>
   <div class="tl">
-    <div class="row"><span class="when">Internship</span><div><b>Python Development Intern · Skilldzire</b><small>Built the Buddy AI app in Python with LLM and API integrations.</small></div></div>
+    <div class="row"><span class="when">Sep – Dec 2025</span><div><b>Python Development Intern · SkillDzire</b><small>Built the Buddy AI agent in Python and FastAPI: LLM tool-calling across 22 tools, 4-provider failover, voice chat, Docker and CI/CD.</small></div></div>
     <div class="row"><span class="when">2022 – 2026</span><div><b>B.Tech, Computer Science (AI &amp; ML)</b><small>Dr. RVR &amp; NRI Institute of Technology · CGPA 7.37 / 10</small></div></div>
     <div class="row"><span class="when">2020 – 2022</span><div><b>Intermediate (MPC)</b><small>Sri Chaitanya Junior College, Vijayawada</small></div></div>
     <div class="row"><span class="when">2020</span><div><b>SSC (Class 10)</b><small>Sri Chaitanya, Nunna · CGPA 10 / 10</small></div></div>
-    <div class="row"><span class="when">Certified</span><div><b>Generative AI</b> · Codegnan IT Solutions<small>Machine Learning · Great Learning&nbsp;&nbsp;/&nbsp;&nbsp;NLP &amp; Machine Learning · Great Learning&nbsp;&nbsp;/&nbsp;&nbsp;Intro to IoT · NPTEL</small></div></div>
+    <div class="row"><span class="when">Certified</span><div><b>Generative AI</b> · Codegnan IT Solutions<small>NLP &amp; Machine Learning · Great Learning&nbsp;&nbsp;/&nbsp;&nbsp;Introduction to IoT · NPTEL</small></div></div>
   </div>
 </section>
 
